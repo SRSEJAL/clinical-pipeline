@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Large raw data files (download these separately)
+raw_data/**/*.json
+raw_data/**/*.xlsx
+raw_data/**/*.zip
+raw_data/**/ISRCTN_search_results*.csv
+raw_data/**/documents_all_en_only_en.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+*.log
+cleaned_data/

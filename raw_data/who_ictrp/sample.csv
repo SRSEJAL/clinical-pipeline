@@ -1,0 +1,3 @@
+﻿trial_id,source_id,title,condition,condition_icd10,intervention,phase,recruitment_status,country,date_registration,date_enrollment,date_completed,target_enrollment
+WHO-001,1,Sample WHO Trial 1,Diabetes,E11,Drug A,Phase 3,Recruiting,India,2024-01-01,2024-02-01,2025-01-01,100
+WHO-002,1,Sample WHO Trial 2,Cancer,C34,Drug B,Phase 2,Completed,USA,2023-01-01,2023-03-01,2024-01-01,200

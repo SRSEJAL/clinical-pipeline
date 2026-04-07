@@ -1,0 +1,7 @@
+﻿pandas
+requests
+sqlalchemy
+psycopg2-binary
+lxml
+openpyxl
+python-dotenv
